@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Web developer, UI UX, AI explorer, automation, Sri Lanka">
+<title>Web developer, UI UX, AI explorer, automation, Sri Lanka</title>
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+</defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}45%,100%{transform:translateX(1100px)}}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<g class="rise" style="animation-delay:0.00s"><rect x="15.0" y="6" width="199" height="44" rx="22" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="39.0" cy="28" r="5" fill="#22d3ee" class="pulse" style="animation-delay:0.0s"/>
+<text x="55.0" y="34" font-size="15" font-weight="800" letter-spacing="1" fill="#f1f5ff">WEB DEVELOPER</text></g><g class="rise" style="animation-delay:0.12s"><rect x="224.0" y="6" width="133" height="44" rx="22" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="248.0" cy="28" r="5" fill="#a78bfa" class="pulse" style="animation-delay:0.3s"/>
+<text x="264.0" y="34" font-size="15" font-weight="800" letter-spacing="1" fill="#f1f5ff">UI / UX</text></g><g class="rise" style="animation-delay:0.24s"><rect x="367.0" y="6" width="177" height="44" rx="22" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="391.0" cy="28" r="5" fill="#f472b6" class="pulse" style="animation-delay:0.6s"/>
+<text x="407.0" y="34" font-size="15" font-weight="800" letter-spacing="1" fill="#f1f5ff">AI EXPLORER</text></g><g class="rise" style="animation-delay:0.36s"><rect x="554.0" y="6" width="166" height="44" rx="22" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="578.0" cy="28" r="5" fill="#fbbf24" class="pulse" style="animation-delay:0.8999999999999999s"/>
+<text x="594.0" y="34" font-size="15" font-weight="800" letter-spacing="1" fill="#f1f5ff">AUTOMATION</text></g><g class="rise" style="animation-delay:0.48s"><rect x="730.0" y="6" width="155" height="44" rx="22" fill="#34d399" fill-opacity=".1" stroke="#34d399" stroke-opacity=".8" stroke-width="1.5"/>
+<circle cx="754.0" cy="28" r="5" fill="#34d399" class="pulse" style="animation-delay:1.2s"/>
+<text x="770.0" y="34" font-size="15" font-weight="800" letter-spacing="1" fill="#f1f5ff">SRI LANKA</text></g>
+</svg>
