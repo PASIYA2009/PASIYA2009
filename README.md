@@ -17,7 +17,6 @@
 <a href="https://github.com/PASIYA2009"><img src="./assets/github.svg" width="100%" alt="GitHub link card"/></a>
 
 <img src="./assets/footer.svg" width="100%" alt="PASIYA OFC footer"/>
-
 <img src="https://raw.githubusercontent.com/PASIYA2009/PASIYA2009/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
 </div>

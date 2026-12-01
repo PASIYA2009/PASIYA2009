@@ -19,7 +19,7 @@
     <rect x="22" y="23" width="5" height="25" rx="2.5" fill="#7C3AED" filter="url(#glow)"/>
     <text x="40" y="42" class="sub">02 / WEB</text>
     <text x="28" y="82" class="title">FRONTEND ENGINEERING</text>
-    <text x="28" y="112" class="body">HTML · CSS · JavaScript · TypeScript</text><text x="28" y="137" class="body">React · Next.js · Tailwind · Bootstrap</text><text x="28" y="162" class="body">Responsive interfaces & component design</text>
+    <text x="28" y="112" class="body">HTML · CSS · JavaScript · TypeScript</text><text x="28" y="137" class="body">React · Next.js · Tailwind · Bootstrap</text><text x="28" y="162" class="body">Responsive interfaces &amp; component design</text>
     
     <path d="M28 193 H512" stroke="#7C3AED" stroke-opacity=".24" stroke-dasharray="3 7">
       <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>

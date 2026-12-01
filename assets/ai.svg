@@ -18,8 +18,8 @@
     </circle>
     <rect x="22" y="23" width="5" height="25" rx="2.5" fill="#FF3CAC" filter="url(#glow)"/>
     <text x="40" y="42" class="sub">04 / INTELLIGENCE</text>
-    <text x="28" y="82" class="title">AI & AUTOMATION</text>
-    <text x="28" y="112" class="body">AI applications & assistant concepts</text><text x="28" y="137" class="body">API integrations and smart workflows</text><text x="28" y="162" class="body">Automation experiments & developer tools</text>
+    <text x="28" y="82" class="title">AI &amp; AUTOMATION</text>
+    <text x="28" y="112" class="body">AI applications &amp; assistant concepts</text><text x="28" y="137" class="body">API integrations and smart workflows</text><text x="28" y="162" class="body">Automation experiments &amp; developer tools</text>
     
     <path d="M28 193 H512" stroke="#FF3CAC" stroke-opacity=".24" stroke-dasharray="3 7">
       <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>

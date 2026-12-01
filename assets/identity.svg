@@ -19,7 +19,7 @@
     <rect x="22" y="23" width="5" height="25" rx="2.5" fill="#00E5FF" filter="url(#glow)"/>
     <text x="40" y="42" class="sub">01 / IDENTITY</text>
     <text x="28" y="82" class="title">PASIDU ESHAN</text>
-    <text x="28" y="112" class="body">17+  ·  Anuradhapura, Sri Lanka 🇱🇰</text><text x="28" y="137" class="body">Personal brand: PASIYA OFC</text><text x="28" y="162" class="body">Exploring technology through building</text><text x="28" y="187" class="body">Focus: web, AI, automation & design</text>
+    <text x="28" y="112" class="body">17+  ·  Anuradhapura, Sri Lanka 🇱🇰</text><text x="28" y="137" class="body">Personal brand: PASIYA OFC</text><text x="28" y="162" class="body">Exploring technology through building</text><text x="28" y="187" class="body">Focus: web, AI, automation &amp; design</text>
     
     <path d="M28 213 H512" stroke="#00E5FF" stroke-opacity=".24" stroke-dasharray="3 7">
       <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
