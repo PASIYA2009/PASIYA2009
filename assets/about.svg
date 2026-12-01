@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#17112b"/></linearGradient><linearGradient id="line"><stop stop-color="#00e5ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="520" rx="30" fill="url(#bg)"/><rect x="2" y="2" width="1196" height="516" rx="28" fill="none" stroke="#28334e" stroke-width="2"/>
+<circle cx="1080" cy="45" r="100" fill="#7c3aed" opacity=".10"/><circle cx="1120" cy="65" r="55" fill="#00d9ff" opacity=".08"/>
+<text x="54" y="62" fill="#67e8f9" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">PASIYA OFC  /  DIGITAL PROFILE</text>
+<text x="54" y="118" fill="#ffffff" font-family="Arial,sans-serif" font-size="42" font-weight="700">ABOUT / PASIDU ESHAN</text>
+<text x="56" y="153" fill="#9ba9c5" font-family="Arial,sans-serif" font-size="19">A curious young digital creator from Sri Lanka.</text>
+<rect x="34.0" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="35.0" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
+<text x="58.0" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">NAME</text>
+<text x="58.0" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Pasidu Eshan</text>
+<text x="58.0" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">PERSONAL IDENTITY</text>
+<rect x="418.6666666666667" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="419.6666666666667" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
+<text x="442.6666666666667" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">BRAND</text>
+<text x="442.6666666666667" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">PASIYA OFC</text>
+<text x="442.6666666666667" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">CREATOR BRAND</text>
+<rect x="803.3333333333334" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="804.3333333333334" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
+<text x="827.3333333333334" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">LOCATION</text>
+<text x="827.3333333333334" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Anuradhapura, Sri Lanka 🇱🇰</text>
+<text x="827.3333333333334" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">BASED IN SRI LANKA</text>
+<rect x="34.0" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="35.0" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
+<text x="58.0" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">AGE</text>
+<text x="58.0" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">17+</text>
+<text x="58.0" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">YOUNG CREATOR</text>
+<rect x="418.6666666666667" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="419.6666666666667" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
+<text x="442.6666666666667" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">MINDSET</text>
+<text x="442.6666666666667" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Learning • Building • Improving</text>
+<text x="442.6666666666667" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">ALWAYS EXPLORING</text>
+<rect x="803.3333333333334" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="804.3333333333334" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
+<text x="827.3333333333334" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">INTERESTS</text>
+<text x="827.3333333333334" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Web • AI • Automation • UI/UX</text>
+<text x="827.3333333333334" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">DIGITAL CRAFT</text>
+<text x="600" y="505" text-anchor="middle" fill="#66738e" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">LEARN  •  BUILD  •  CREATE  •  IMPROVE</text></svg>
