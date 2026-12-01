@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
-<defs>
+<defs><style>
+        .motion-glow{animation:glowPulse 3.6s ease-in-out infinite}
+        @keyframes glowPulse{0%,100%{opacity:.25}50%{opacity:.85}}
+        </style>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B17"/><stop offset=".55" stop-color="#17143A"/><stop offset="1" stop-color="#071B2A"/></linearGradient>
  <linearGradient id="neon"><stop stop-color="#00E5FF"/><stop offset=".55" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF3CAC"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -15,4 +18,4 @@
 <rect x="70" y="235" width="220" height="38" rx="11" fill="#00D9FF" fill-opacity=".13" stroke="#00D9FF" stroke-opacity=".8"/>
 <text x="180" y="260" text-anchor="middle" fill="#DDFBFF" font-family="Segoe UI,Arial" font-size="13" font-weight="700" letter-spacing="2">BUILD / CREATE / LEARN</text>
 <circle cx="1110" cy="235" r="4" fill="#00E5FF" filter="url(#glow)"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
-</svg>
+<circle class="motion-glow" cx="94%" cy="12%" r="34" fill="#00d9ff" opacity=".08"/></svg>

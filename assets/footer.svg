@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
-<defs><linearGradient id="g"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF3CAC"/></linearGradient></defs>
+<defs><style>
+        .motion-glow{animation:glowPulse 3.6s ease-in-out infinite}
+        @keyframes glowPulse{0%,100%{opacity:.25}50%{opacity:.85}}
+        </style><linearGradient id="g"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF3CAC"/></linearGradient></defs>
 <rect width="1200" height="150" rx="20" fill="#090E1C"/>
 <path d="M0 20 Q300 100 600 30 T1200 25" fill="none" stroke="url(#g)" stroke-width="3"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 20 Q300 100 600 30 T1200 25;M0 55 Q300 -10 600 75 T1200 40;M0 20 Q300 100 600 30 T1200 25"/></path>
 <text x="600" y="92" text-anchor="middle" font-family="Segoe UI,Arial" font-size="28" font-weight="700" fill="#F4F7FF" letter-spacing="4">PASIYA OFC</text>
 <text x="600" y="120" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12" fill="#00E5FF" letter-spacing="3">IMAGINE · CREATE · IMPROVE</text>
-</svg>
+<circle class="motion-glow" cx="94%" cy="12%" r="34" fill="#00d9ff" opacity=".08"/></svg>

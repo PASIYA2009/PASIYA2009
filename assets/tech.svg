@@ -1,32 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#17112b"/></linearGradient><linearGradient id="line"><stop stop-color="#00e5ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="520" rx="30" fill="url(#bg)"/><rect x="2" y="2" width="1196" height="516" rx="28" fill="none" stroke="#28334e" stroke-width="2"/>
-<circle cx="1080" cy="45" r="100" fill="#7c3aed" opacity=".10"/><circle cx="1120" cy="65" r="55" fill="#00d9ff" opacity=".08"/>
-<text x="54" y="62" fill="#67e8f9" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">PASIYA OFC  /  DIGITAL PROFILE</text>
-<text x="54" y="118" fill="#ffffff" font-family="Arial,sans-serif" font-size="42" font-weight="700">TECHNOLOGY TOOLKIT</text>
-<text x="56" y="153" fill="#9ba9c5" font-family="Arial,sans-serif" font-size="19">Technologies and platforms I explore and work with.</text>
-<rect x="34.0" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="35.0" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="58.0" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">FRONTEND</text>
-<text x="58.0" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">HTML • CSS • JavaScript • TypeScript</text>
-<text x="58.0" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">WEB INTERFACES</text>
-<rect x="418.6666666666667" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="419.6666666666667" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="442.6666666666667" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">FRAMEWORKS</text>
-<text x="442.6666666666667" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">React • Next.js • Tailwind • Bootstrap</text>
-<text x="442.6666666666667" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">FRONTEND TOOLS</text>
-<rect x="803.3333333333334" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="804.3333333333334" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="827.3333333333334" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">BACKEND</text>
-<text x="827.3333333333334" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Node.js • Express • PHP • Python</text>
-<text x="827.3333333333334" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">SERVER SIDE</text>
-<rect x="34.0" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="35.0" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="58.0" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">DATABASES</text>
-<text x="58.0" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Firebase • Supabase • MongoDB • MySQL</text>
-<text x="58.0" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">DATA & STORAGE</text>
-<rect x="418.6666666666667" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="419.6666666666667" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="442.6666666666667" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">WORKFLOW</text>
-<text x="442.6666666666667" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Git • GitHub • VS Code • Vercel</text>
-<text x="442.6666666666667" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">DEVELOPER TOOLS</text>
-<rect x="803.3333333333334" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="804.3333333333334" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="827.3333333333334" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">EXPLORATION</text>
-<text x="827.3333333333334" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">APIs • AI tools • Automation</text>
-<text x="827.3333333333334" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">CONTINUOUS LEARNING</text>
-<text x="600" y="505" text-anchor="middle" fill="#66738e" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">LEARN  •  BUILD  •  CREATE  •  IMPROVE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d1b"/><stop offset="1" stop-color="#1b1230"/></linearGradient><linearGradient id="edge"><stop stop-color="#00e5ff"/><stop offset=".52" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ff4da6"/></linearGradient></defs>
+<style>
+.card{animation:rise 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.shimmer{stroke-dasharray:18 14;animation:dash 9s linear infinite}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.65;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes dash{to{stroke-dashoffset:-320}}
+</style>
+<rect width="1200" height="820" rx="34" fill="url(#bg)"/><rect x="3" y="3" width="1194" height="814" rx="31" fill="none" stroke="#293553" stroke-width="2"/>
+<circle cx="1080" cy="60" r="120" fill="#7c3aed" opacity=".09"/><circle cx="1100" cy="65" r="65" fill="#00d9ff" opacity=".08"/>
+<text x="56" y="64" fill="#67e8f9" font-family="Arial" font-size="18" letter-spacing="5">PASIYA OFC / SKILLS &amp; TECHNOLOGIES</text>
+<text x="56" y="125" fill="#fff" font-family="Arial" font-size="46" font-weight="700">MY TECH STACK</text>
+<text x="58" y="160" fill="#a8b4ce" font-family="Arial" font-size="20">Tools and technologies I learn, explore and build with</text>
+<path d="M56 184 H1144" stroke="url(#edge)" stroke-width="3" class="shimmer"/>
+<g class="card"><rect x="56" y="210" width="526" height="184" rx="22" fill="#101a2e" stroke="#344363" stroke-width="1.5"/><rect x="57" y="211" width="524" height="5" rx="3" fill="url(#edge)"/><text x="80" y="249" fill="#f7f8ff" font-family="Arial" font-size="22" font-weight="700">FRONTEND</text>
+<g><circle class="pulse" cx="100" cy="288" r="16" fill="#172842" stroke="#E34F26" stroke-width="2"/><text x="100" y="294" text-anchor="middle" fill="#E34F26" font-family="Arial" font-size="12" font-weight="700">HTML</text><text x="124" y="294" fill="#dce6fb" font-family="Arial" font-size="16">HTML5</text></g>
+<g><circle class="pulse" cx="264" cy="288" r="16" fill="#172842" stroke="#1572B6" stroke-width="2"/><text x="264" y="294" text-anchor="middle" fill="#1572B6" font-family="Arial" font-size="16" font-weight="700">CSS</text><text x="288" y="294" fill="#dce6fb" font-family="Arial" font-size="16">CSS3</text></g>
+<g><circle class="pulse" cx="428" cy="288" r="16" fill="#172842" stroke="#F7DF1E" stroke-width="2"/><text x="428" y="294" text-anchor="middle" fill="#F7DF1E" font-family="Arial" font-size="16" font-weight="700">JS</text><text x="452" y="294" fill="#dce6fb" font-family="Arial" font-size="16">JavaScript</text></g>
+<g><circle class="pulse" cx="100" cy="336" r="16" fill="#172842" stroke="#3178C6" stroke-width="2"/><text x="100" y="342" text-anchor="middle" fill="#3178C6" font-family="Arial" font-size="16" font-weight="700">TS</text><text x="124" y="342" fill="#dce6fb" font-family="Arial" font-size="16">TypeScript</text></g>
+<g><circle class="pulse" cx="264" cy="336" r="16" fill="#172842" stroke="#61DAFB" stroke-width="2"/><text x="264" y="342" text-anchor="middle" fill="#61DAFB" font-family="Arial" font-size="16" font-weight="700">⚛</text><text x="288" y="342" fill="#dce6fb" font-family="Arial" font-size="16">React</text></g>
+<g><circle class="pulse" cx="428" cy="336" r="16" fill="#172842" stroke="#FFFFFF" stroke-width="2"/><text x="428" y="342" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">N</text><text x="452" y="342" fill="#dce6fb" font-family="Arial" font-size="16">Next.js</text></g>
+<text x="80" y="380" fill="#67e8f9" font-family="Arial" font-size="12" letter-spacing="2">WEB INTERFACES</text></g>
+<g class="card"><rect x="618" y="210" width="526" height="184" rx="22" fill="#101a2e" stroke="#344363" stroke-width="1.5"/><rect x="619" y="211" width="524" height="5" rx="3" fill="url(#edge)"/><text x="642" y="249" fill="#f7f8ff" font-family="Arial" font-size="22" font-weight="700">BACKEND</text>
+<g><circle class="pulse" cx="662" cy="288" r="16" fill="#172842" stroke="#68A063" stroke-width="2"/><text x="662" y="294" text-anchor="middle" fill="#68A063" font-family="Arial" font-size="12" font-weight="700">NODE</text><text x="686" y="294" fill="#dce6fb" font-family="Arial" font-size="16">Node.js</text></g>
+<g><circle class="pulse" cx="826" cy="288" r="16" fill="#172842" stroke="#FFFFFF" stroke-width="2"/><text x="826" y="294" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">EX</text><text x="850" y="294" fill="#dce6fb" font-family="Arial" font-size="16">Express</text></g>
+<g><circle class="pulse" cx="990" cy="288" r="16" fill="#172842" stroke="#3776AB" stroke-width="2"/><text x="990" y="294" text-anchor="middle" fill="#3776AB" font-family="Arial" font-size="16" font-weight="700">PY</text><text x="1014" y="294" fill="#dce6fb" font-family="Arial" font-size="16">Python</text></g>
+<g><circle class="pulse" cx="662" cy="336" r="16" fill="#172842" stroke="#777BB4" stroke-width="2"/><text x="662" y="342" text-anchor="middle" fill="#777BB4" font-family="Arial" font-size="16" font-weight="700">PHP</text><text x="686" y="342" fill="#dce6fb" font-family="Arial" font-size="16">PHP</text></g>
+<text x="642" y="380" fill="#67e8f9" font-family="Arial" font-size="12" letter-spacing="2">SERVER & LOGIC</text></g>
+<g class="card"><rect x="56" y="414" width="526" height="184" rx="22" fill="#101a2e" stroke="#344363" stroke-width="1.5"/><rect x="57" y="415" width="524" height="5" rx="3" fill="url(#edge)"/><text x="80" y="453" fill="#f7f8ff" font-family="Arial" font-size="22" font-weight="700">DATABASE</text>
+<g><circle class="pulse" cx="100" cy="492" r="16" fill="#172842" stroke="#47A248" stroke-width="2"/><text x="100" y="498" text-anchor="middle" fill="#47A248" font-family="Arial" font-size="16" font-weight="700">MDB</text><text x="124" y="498" fill="#dce6fb" font-family="Arial" font-size="16">MongoDB</text></g>
+<g><circle class="pulse" cx="264" cy="492" r="16" fill="#172842" stroke="#4479A1" stroke-width="2"/><text x="264" y="498" text-anchor="middle" fill="#4479A1" font-family="Arial" font-size="16" font-weight="700">SQL</text><text x="288" y="498" fill="#dce6fb" font-family="Arial" font-size="16">MySQL</text></g>
+<g><circle class="pulse" cx="428" cy="492" r="16" fill="#172842" stroke="#FFCA28" stroke-width="2"/><text x="428" y="498" text-anchor="middle" fill="#FFCA28" font-family="Arial" font-size="16" font-weight="700">FB</text><text x="452" y="498" fill="#dce6fb" font-family="Arial" font-size="16">Firebase</text></g>
+<g><circle class="pulse" cx="100" cy="540" r="16" fill="#172842" stroke="#3ECF8E" stroke-width="2"/><text x="100" y="546" text-anchor="middle" fill="#3ECF8E" font-family="Arial" font-size="16" font-weight="700">SB</text><text x="124" y="546" fill="#dce6fb" font-family="Arial" font-size="16">Supabase</text></g>
+<text x="80" y="584" fill="#67e8f9" font-family="Arial" font-size="12" letter-spacing="2">DATA PLATFORMS</text></g>
+<g class="card"><rect x="618" y="414" width="526" height="184" rx="22" fill="#101a2e" stroke="#344363" stroke-width="1.5"/><rect x="619" y="415" width="524" height="5" rx="3" fill="url(#edge)"/><text x="642" y="453" fill="#f7f8ff" font-family="Arial" font-size="22" font-weight="700">UI / UX & DESIGN</text>
+<g><circle class="pulse" cx="662" cy="492" r="16" fill="#172842" stroke="#F24E1E" stroke-width="2"/><text x="662" y="498" text-anchor="middle" fill="#F24E1E" font-family="Arial" font-size="16" font-weight="700">F</text><text x="686" y="498" fill="#dce6fb" font-family="Arial" font-size="16">Figma</text></g>
+<g><circle class="pulse" cx="826" cy="492" r="16" fill="#172842" stroke="#38BDF8" stroke-width="2"/><text x="826" y="498" text-anchor="middle" fill="#38BDF8" font-family="Arial" font-size="16" font-weight="700">TW</text><text x="850" y="498" fill="#dce6fb" font-family="Arial" font-size="16">Tailwind CSS</text></g>
+<g><circle class="pulse" cx="990" cy="492" r="16" fill="#172842" stroke="#7952B3" stroke-width="2"/><text x="990" y="498" text-anchor="middle" fill="#7952B3" font-family="Arial" font-size="16" font-weight="700">B</text><text x="1014" y="498" fill="#dce6fb" font-family="Arial" font-size="16">Bootstrap</text></g>
+<text x="642" y="584" fill="#67e8f9" font-family="Arial" font-size="12" letter-spacing="2">INTERFACE DESIGN</text></g>
+<g class="card"><rect x="56" y="618" width="526" height="184" rx="22" fill="#101a2e" stroke="#344363" stroke-width="1.5"/><rect x="57" y="619" width="524" height="5" rx="3" fill="url(#edge)"/><text x="80" y="657" fill="#f7f8ff" font-family="Arial" font-size="22" font-weight="700">TOOLS & WORKFLOW</text>
+<g><circle class="pulse" cx="100" cy="696" r="16" fill="#172842" stroke="#F05032" stroke-width="2"/><text x="100" y="702" text-anchor="middle" fill="#F05032" font-family="Arial" font-size="16" font-weight="700">GIT</text><text x="124" y="702" fill="#dce6fb" font-family="Arial" font-size="16">Git</text></g>
+<g><circle class="pulse" cx="264" cy="696" r="16" fill="#172842" stroke="#FFFFFF" stroke-width="2"/><text x="264" y="702" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">GH</text><text x="288" y="702" fill="#dce6fb" font-family="Arial" font-size="16">GitHub</text></g>
+<g><circle class="pulse" cx="428" cy="696" r="16" fill="#172842" stroke="#007ACC" stroke-width="2"/><text x="428" y="702" text-anchor="middle" fill="#007ACC" font-family="Arial" font-size="16" font-weight="700"></></text><text x="452" y="702" fill="#dce6fb" font-family="Arial" font-size="16">VS Code</text></g>
+<g><circle class="pulse" cx="100" cy="744" r="16" fill="#172842" stroke="#FFFFFF" stroke-width="2"/><text x="100" y="750" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">▲</text><text x="124" y="750" fill="#dce6fb" font-family="Arial" font-size="16">Vercel</text></g>
+<text x="80" y="788" fill="#67e8f9" font-family="Arial" font-size="12" letter-spacing="2">DEVELOPMENT TOOLS</text></g>
+<g class="card"><rect x="618" y="618" width="526" height="184" rx="22" fill="#101a2e" stroke="#344363" stroke-width="1.5"/><rect x="619" y="619" width="524" height="5" rx="3" fill="url(#edge)"/><text x="642" y="657" fill="#f7f8ff" font-family="Arial" font-size="22" font-weight="700">CLOUD & SERVICES</text>
+<g><circle class="pulse" cx="662" cy="696" r="16" fill="#172842" stroke="#FFFFFF" stroke-width="2"/><text x="662" y="702" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="16" font-weight="700">▲</text><text x="686" y="702" fill="#dce6fb" font-family="Arial" font-size="16">Vercel</text></g>
+<g><circle class="pulse" cx="826" cy="696" r="16" fill="#172842" stroke="#3ECF8E" stroke-width="2"/><text x="826" y="702" text-anchor="middle" fill="#3ECF8E" font-family="Arial" font-size="16" font-weight="700">SB</text><text x="850" y="702" fill="#dce6fb" font-family="Arial" font-size="16">Supabase</text></g>
+<g><circle class="pulse" cx="990" cy="696" r="16" fill="#172842" stroke="#FFCA28" stroke-width="2"/><text x="990" y="702" text-anchor="middle" fill="#FFCA28" font-family="Arial" font-size="16" font-weight="700">FB</text><text x="1014" y="702" fill="#dce6fb" font-family="Arial" font-size="16">Firebase</text></g>
+<text x="642" y="788" fill="#67e8f9" font-family="Arial" font-size="12" letter-spacing="2">DEPLOYMENT & SERVICES</text></g>
+<text x="600" y="800" text-anchor="middle" fill="#7585a5" font-family="Arial" font-size="13" letter-spacing="3">ALWAYS LEARNING • ALWAYS BUILDING</text></svg>
