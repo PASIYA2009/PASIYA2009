@@ -1,46 +1,96 @@
-⚡ PASIYA OFC
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,45:3824A8,100:00D9FF&height=230&section=header&text=PASIYA%20OFC&fontSize=68&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />PASIYA OFC
+
+"INDEPENDENT DEVELOPER · DIGITAL CREATOR"
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+world;Web+Development+%2F+AI+%2F+Automation;Imagine+%E2%86%92+Create+%E2%86%92+Improve" /><br/><a href="https://pasiyaofc.vercel.app">
+<img src="https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-pasiyaofc.vercel.app-00D9FF?style=for-the-badge&labelColor=101426" />
+</a>
+<a href="https://github.com/PASIYA2009">
+<img src="https://img.shields.io/badge/GITHUB-PASIYA2009-3824A8?style=for-the-badge&logo=github&logoColor=white&labelColor=101426" />
+</a><br/><img src="https://komarev.com/ghpvc/?username=PASIYA2009&style=for-the-badge&color=3824A8&label=PROFILE+VIEWS" /></div>---
 
 "// ENGINEERING PROFILE"
 
-🤖 AI & AUTOMATION
-   AI Concepts · Smart Tools
-   Digital Workflows
+<table>
+<tr>
+<td width="25%" align="center">🤖 AI
 
-⚡ BACKEND
-   APIs · Databases
-   Server-side Development
+"LLMs"
 
-🌐 PRODUCT
-   Web · UI · UX
-   Digital Experiences
+"AI Tools"
 
-🖥️ SOFTWARE
-   Development · Technology
-   Creative Solutions
+"Automation"
 
-👋 "whoami"
+</td>
+<td width="25%" align="center">⚡ BACKEND
+
+"APIs"
+
+"Node.js"
+
+"Databases"
+
+</td>
+<td width="25%" align="center">🌐 PRODUCT
+
+"Web"
+
+"UI / UX"
+
+"Digital"
+
+</td>
+<td width="25%" align="center">🖥️ SOFTWARE
+
+"Development"
+
+"Technology"
+
+"Creative"
+
+</td>
+</tr>
+</table>👋 "whoami"
 
 ┌──(pasiya㉿dev)-[~]
 └─$ whoami
 
 PASIYA OFC
 
+Independent Developer
 Web Developer
 AI & Automation Enthusiast
 Student Developer
 UI/UX Explorer
 Digital Creator
-Technology Enthusiast
 
 I'm Pasidu Eshan, a young developer from 🇱🇰 Sri Lanka.
 
-I enjoy exploring modern web technologies, experimenting with AI, designing interfaces and creating digital experiences.
-
-I believe development is more than writing code. It's about understanding problems, exploring solutions and turning ideas into something real.
+I enjoy exploring modern technologies, building web experiences, experimenting with AI and creating digital solutions.
 
 My interests connect:
 
-"Artificial Intelligence × Software Development × Product Design × Digital Experiences"
+"Artificial Intelligence × Software Engineering × Product Design × Digital Experiences"
+
+My development journey
+
+IDEA
+  ↓
+RESEARCH
+  ↓
+ARCHITECTURE
+  ↓
+UI / UX
+  ↓
+CODE
+  ↓
+BACKEND
+  ↓
+TESTING
+  ↓
+DEPLOYMENT
+  ↓
+IMPROVEMENT
 
 ---
 
@@ -57,10 +107,9 @@ My interests connect:
   "primary_focus": [
     "Web Development",
     "Artificial Intelligence",
-    "UI / UX Design",
     "Automation",
-    "Software Development",
-    "Digital Experiences"
+    "UI / UX",
+    "Software Development"
   ],
 
   "main_stack": [
@@ -70,101 +119,124 @@ My interests connect:
     "React",
     "Next.js",
     "Node.js",
-    "HTML",
-    "CSS"
+    "Firebase"
   ],
 
   "current_mode": "LEARNING & BUILDING",
   "philosophy": "Imagine → Create → Improve",
-  "status": "ONLINE 🟢"
+  "status": "🟢 ONLINE"
 }
 
 ---
 
 🚀 PASIYA DIGITAL ECOSYSTEM
 
-One identity. A world of digital possibilities.
+One identity. Multiple digital possibilities.
 
-Welcome to the PASIYA OFC digital space.
+<table>
+<tr>
+<td width="50%" valign="top">🌐 PASIYA OFC
 
-My personal website is the central place to explore my online identity, digital presence and technology interests.
+Official Digital Platform
 
-                  ┌──────────────────────┐
-                  │      PASIYA OFC      │
-                  │   DIGITAL IDENTITY   │
-                  └──────────┬───────────┘
-                             │
-          ┌──────────────────┼──────────────────┐
-          ▼                  ▼                  ▼
-    ┌───────────┐      ┌───────────┐      ┌───────────┐
-    │    WEB    │      │    AI     │      │ AUTOMATION│
-    │ DEVELOPMENT│     │ TECHNOLOGY│      │  SYSTEMS  │
-    └───────────┘      └───────────┘      └───────────┘
-          │                  │                  │
-          └──────────────────┼──────────────────┘
-                             ▼
-                   DIGITAL EXPERIENCES
+My personal website and central digital identity.
 
-🌐 OFFICIAL WEBSITE
+<a href="https://pasiyaofc.vercel.app">
+<img src="https://img.shields.io/badge/EXPLORE_WEBSITE-00D9FF?style=for-the-badge&labelColor=101426" />
+</a></td>
+<td width="50%" valign="top">💻 PASIYA GITHUB
 
-PASIYA OFC — Personal Digital Platform
+Developer Profile
 
-Explore my website:
+My development identity, learning journey and technology interests.
 
-"→ OPEN PASIYA OFC WEBSITE" (https://pasiyaofc.vercel.app)
+<a href="https://github.com/PASIYA2009">
+<img src="https://img.shields.io/badge/OPEN_GITHUB-3824A8?style=for-the-badge&logo=github&labelColor=101426" />
+</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top">🤖 AI EXPLORATION
 
----
+AI tools, intelligent applications and modern AI concepts.
+
+</td>
+<td width="50%" valign="top">⚙️ AUTOMATION
+
+Exploring smart workflows, API integration and automation systems.
+
+</td>
+</tr>
+</table>---
 
 🤖 ARTIFICIAL INTELLIGENCE
 
-I'm interested in understanding how AI can improve software and everyday digital experiences.
+<table>
+<tr>
+<td width="50%" valign="top">🧠 AI TECHNOLOGY
 
-Areas of Interest
-
-- AI-powered applications
-- AI assistants
 - Large Language Models
+- AI Assistants
 - Prompt Engineering
 - AI API Integration
-- AI-powered Automation
-- Intelligent Workflows
+- AI Applications
+- Vision Concepts
+
+</td>
+<td width="50%" valign="top">⚡ AI SYSTEMS
+
+- AI Automation
+- Tool Integration
+- Smart Workflows
+- Model Integration
 - Chat Interfaces
-- AI Tools
-- Machine Learning Concepts
+- AI Developer Tools
 
-AI Concept Architecture
+</td>
+</tr>
+</table>AI architecture concept
 
-              ┌────────────────────┐
-              │       USER         │
-              └─────────┬──────────┘
-                        │
-                        ▼
-              ┌────────────────────┐
-              │    APPLICATION     │
-              └─────────┬──────────┘
-                        │
-                        ▼
-              ┌────────────────────┐
-              │     AI ENGINE      │
-              └─────────┬──────────┘
-                        │
-             ┌──────────┼──────────┐
-             ▼          ▼          ▼
-          PROMPT      MODEL       TOOLS
-             │          │          │
-             └──────────┼──────────┘
-                        ▼
-              ┌────────────────────┐
-              │      RESPONSE      │
-              └────────────────────┘
+             ┌────────────────────┐
+             │       USER         │
+             └─────────┬──────────┘
+                       ▼
+             ┌────────────────────┐
+             │    APPLICATION     │
+             └─────────┬──────────┘
+                       ▼
+             ┌────────────────────┐
+             │     AI ENGINE      │
+             └─────────┬──────────┘
+                       │
+            ┌──────────┼──────────┐
+            ▼          ▼          ▼
+          PROMPT      MODEL      TOOLS
+            └──────────┼──────────┘
+                       ▼
+             ┌────────────────────┐
+             │      RESPONSE      │
+             └────────────────────┘
 
 ---
 
+🧰 TECH ARSENAL
+
+💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php&theme=dark" />🌐 Frontend Engineering
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" />⚙️ Backend Engineering
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />🗄️ Database & Services
+
+<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,mysql&theme=dark" />🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />---
+
 ⚡ WEB ENGINEERING
 
-I enjoy exploring modern web technologies and building responsive, interactive web experiences.
-
-Frontend Development
+<table>
+<tr>
+<td width="50%" valign="top">🌐 FRONTEND
 
 - HTML5
 - CSS3
@@ -174,246 +246,264 @@ Frontend Development
 - Next.js
 - Tailwind CSS
 - Bootstrap
-- Responsive Design
-- Modern UI Development
+- Responsive UI
+- Component Architecture
 - CSS Animations
-- Component-based Interfaces
 
-Backend Development
+</td>
+<td width="50%" valign="top">⚙️ BACKEND
 
 - Node.js
 - Express.js
 - PHP
 - Python
 - REST APIs
-- Server-side Logic
 - API Integration
+- Server-side Logic
 - Authentication Concepts
 - Backend Architecture
 
-Databases & Services
+</td>
+</tr>
+</table>🗄️ DATA SYSTEMS
 
-- Firebase
-- Supabase
-- MongoDB
-- MySQL
-- Database Design
-- Data Management
-- Authentication Services
-
----
-
-🧰 TECH ARSENAL
-
-💻 Programming Languages
-
-"JavaScript" "TypeScript" "Python" "PHP" "HTML" "CSS"
-
-🌐 Frontend
-
-"React" "Next.js" "Tailwind CSS" "Bootstrap"
-
-⚙️ Backend
-
-"Node.js" "Express.js" "PHP" "Python"
-
-🗄️ Databases
-
-"Firebase" "Supabase" "MongoDB" "MySQL"
-
-🔧 Developer Tools
-
-"Git" "GitHub" "VS Code" "Vercel"
-
-«Technologies listed here represent tools and areas I explore and work with as I continue learning.»
-
----
+<table>
+<tr>
+<td align="center">🔥 Firebase</td>
+<td align="center">⚡ Supabase</td>
+<td align="center">🍃 MongoDB</td>
+<td align="center">🐬 MySQL</td>
+</tr>
+</table>---
 
 🎨 UI / UX ENGINEERING
 
-I enjoy exploring interfaces that are modern, clean, interactive and easy to use.
+<table>
+<tr>
+<td width="33%" align="center">🌑 DARK UI
 
-Design Interests
+Premium dark interfaces
 
-- Dark UI
-- Glassmorphism
-- Minimalist Design
-- Modern Dashboards
-- Responsive Interfaces
-- Animated Components
-- Interactive Cards
-- Micro-interactions
-- Gradient Interfaces
-- Typography
-- User Experience
-- Design Systems
+</td>
+<td width="33%" align="center">💎 GLASS UI
 
-Interface Design Philosophy
+Glass-style components
 
-DESIGN
-  │
-  ▼
-USER EXPERIENCE
-  │
-  ▼
-VISUAL STRUCTURE
-  │
-  ▼
-INTERACTIONS
-  │
-  ▼
-RESPONSIVE UI
-  │
-  ▼
-BETTER EXPERIENCE
+</td>
+<td width="33%" align="center">✨ MOTION
 
----
+Animations & interactions
 
-⚙️ AUTOMATION & SYSTEMS
+</td>
+</tr>
+<tr>
+<td width="33%" align="center">📱 RESPONSIVE
 
-I'm interested in how automation can simplify repetitive tasks and connect different digital services.
+Mobile-first layouts
 
-Areas I'm Exploring
+</td>
+<td width="33%" align="center">🎯 UX
 
+User-focused experiences
+
+</td>
+<td width="33%" align="center">🎨 DESIGN
+
+Modern visual systems
+
+</td>
+</tr>
+</table>---
+
+🔌 API & AUTOMATION
+
+                  YOUR APPLICATION
+                         │
+                         ▼
+                 ┌───────────────┐
+                 │   API LAYER   │
+                 └───────┬───────┘
+                         │
+              ┌──────────┼──────────┐
+              ▼          ▼          ▼
+           REQUEST     ROUTING    RESPONSE
+              │          │          │
+              └──────────┼──────────┘
+                         ▼
+                  DIGITAL SERVICE
+
+Areas of interest
+
+- REST APIs
+- JSON
+- API Integration
+- Webhooks
 - Workflow Automation
-- API Automation
-- Browser Automation
-- JavaScript Scripts
 - Python Scripts
-- WhatsApp Automation Concepts
-- Task Automation
-- System Integration
-- AI-assisted Workflows
+- JavaScript Scripts
+- Browser Automation Concepts
+- Smart Digital Workflows
 
 ---
 
 🧱 SOFTWARE ARCHITECTURE
 
-                   ┌───────────────────┐
-                   │       USER        │
-                   └─────────┬─────────┘
-                             │
-                             ▼
-                   ┌───────────────────┐
-                   │    FRONTEND       │
-                   │   React / Next    │
-                   └─────────┬─────────┘
-                             │
-                             ▼
-                   ┌───────────────────┐
-                   │    BACKEND        │
-                   │ Node / Express    │
-                   └─────────┬─────────┘
-                             │
-                  ┌──────────┼──────────┐
-                  ▼          ▼          ▼
-             DATABASE       APIs      SERVICES
-                  │          │          │
-                  └──────────┼──────────┘
-                             ▼
-                   ┌───────────────────┐
-                   │ DIGITAL PRODUCT   │
-                   └───────────────────┘
+                   ┌─────────────────────┐
+                   │      USER / APP     │
+                   └──────────┬──────────┘
+                              ▼
+                   ┌─────────────────────┐
+                   │    FRONTEND / UI    │
+                   │ React · Next.js     │
+                   └──────────┬──────────┘
+                              ▼
+                   ┌─────────────────────┐
+                   │     BACKEND         │
+                   │ Node · Express      │
+                   └──────────┬──────────┘
+                              │
+                 ┌────────────┼────────────┐
+                 ▼            ▼            ▼
+              DATABASE       APIs        SERVICES
+                 │            │            │
+                 └────────────┼────────────┘
+                              ▼
+                   ┌─────────────────────┐
+                   │  DIGITAL PRODUCT   │
+                   └─────────────────────┘
 
 ---
 
 📦 DEVELOPMENT WORKFLOW
 
-┌────────────────────────────────────────────┐
-│             PASIYA WORKFLOW                │
-├────────────────────────────────────────────┤
-│                                            │
-│  01  IDEA                                  │
-│      └── Think about the concept           │
-│                                            │
-│  02  RESEARCH                              │
-│      └── Explore possible solutions        │
-│                                            │
-│  03  DESIGN                                │
-│      └── UI / UX / User Experience         │
-│                                            │
-│  04  PLAN                                  │
-│      └── Structure the application         │
-│                                            │
-│  05  DEVELOP                               │
-│      └── Write and organize code           │
-│                                            │
-│  06  TEST                                  │
-│      └── Find and improve issues           │
-│                                            │
-│  07  DEPLOY                                │
-│      └── Publish the application           │
-│                                            │
-│  08  IMPROVE                               │
-│      └── Learn and make it better          │
-│                                            │
-└────────────────────────────────────────────┘
+<table>
+<tr>
+<td align="center" width="20%">01
+
+💡
+
+IDEA
+
+</td>
+<td align="center" width="20%">02
+
+🔎
+
+RESEARCH
+
+</td>
+<td align="center" width="20%">03
+
+🎨
+
+DESIGN
+
+</td>
+<td align="center" width="20%">04
+
+💻
+
+DEVELOP
+
+</td>
+<td align="center" width="20%">05
+
+🚀
+
+DEPLOY
+
+</td>
+</tr>
+</table>"IDEA → RESEARCH → DESIGN → DEVELOP → TEST → DEPLOY → IMPROVE"
 
 ---
 
-🧠 CURRENT RESEARCH
+🔐 SECURITY & ENGINEERING
 
-┌────────────────────────────────────────────┐
-│              LEARNING ZONE                 │
-├────────────────────────────────────────────┤
-│                                            │
-│  🤖 ARTIFICIAL INTELLIGENCE                │
-│     AI tools · LLMs · AI applications      │
-│                                            │
-│  🌐 MODERN WEB DEVELOPMENT                 │
-│     React · Next.js · TypeScript           │
-│                                            │
-│  ⚡ BACKEND DEVELOPMENT                    │
-│     Node.js · APIs · Databases             │
-│                                            │
-│  🎨 UI / UX DESIGN                         │
-│     Interfaces · Animation · Layouts       │
-│                                            │
-│  🔧 AUTOMATION                             │
-│     Workflows · Scripts · Integration      │
-│                                            │
-│  ☁️ DEPLOYMENT                             │
-│     Vercel · Cloud Services                │
-│                                            │
-└────────────────────────────────────────────┘
+- Authentication concepts
+- Authorization
+- API security
+- Request validation
+- Secure environment variables
+- Database security
+- Access control
+- Error handling
+- Performance awareness
 
 ---
 
-🎯 DEVELOPMENT DIRECTION
+🧠 CURRENTLY EXPLORING
 
-Area| Direction
-Web Development| Building modern web experiences
-Artificial Intelligence| Exploring AI technologies
-Backend| Improving server-side knowledge
-UI / UX| Creating better interfaces
-Automation| Exploring smart workflows
-Databases| Learning data management
-Software| Building useful digital solutions
+<table>
+<tr>
+<td width="50%">🤖 AI TECHNOLOGY
 
----
+AI applications and AI integration.
 
-🧠 ENGINEERING PRINCIPLES
+</td>
+<td width="50%">⚡ MODERN WEB
 
-┌─────────────────────────────────────────────┐
-│                                             │
-│          BUILD SOMETHING REAL               │
-│                                             │
-│          THINK BEFORE CODING                │
-│                                             │
-│          LEARN SOMETHING NEW                │
-│                                             │
-│          IMPROVE EVERY VERSION              │
-│                                             │
-│          NEVER STOP EXPLORING               │
-│                                             │
-└─────────────────────────────────────────────┘
+React, Next.js and TypeScript.
 
-- Good design matters.
-- Performance matters.
-- Security matters.
-- User experience matters.
-- Learning never ends.
-- Every experiment teaches something.
+</td>
+</tr>
+<tr>
+<td width="50%">🔌 API SYSTEMS
+
+Backend services and API design.
+
+</td>
+<td width="50%">🎨 UI ENGINEERING
+
+Modern design and animations.
+
+</td>
+</tr>
+<tr>
+<td width="50%">⚙️ AUTOMATION
+
+Smart workflows and integrations.
+
+</td>
+<td width="50%">☁️ DEPLOYMENT
+
+Cloud and deployment concepts.
+
+</td>
+</tr>
+</table>---
+
+📊 GITHUB ACTIVITY
+
+<div align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PASIYA2009&theme=github_dark" width="100%" /></div>---
+
+🐍 CONTRIBUTION SNAKE
+
+<div align="center"><img src="https://raw.githubusercontent.com/PASIYA2009/PASIYA2009/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" /></div>---
+
+🎯 ENGINEERING PRINCIPLES
+
+┌──────────────────────────────────────────────┐
+│                                              │
+│          BUILD SOMETHING REAL                │
+│                                              │
+│          THINK BEFORE CODING                 │
+│                                              │
+│          LEARN SOMETHING NEW                 │
+│                                              │
+│          IMPROVE EVERY VERSION               │
+│                                              │
+│          NEVER STOP EXPLORING                │
+│                                              │
+└──────────────────────────────────────────────┘
+
+Principle| Meaning
+💡 Creativity| Explore new ideas
+⚡ Performance| Build efficient experiences
+🔐 Security| Think about safety
+🎨 Design| Make interfaces useful
+📚 Learning| Improve continuously
+🚀 Innovation| Turn ideas into products
 
 ---
 
@@ -421,33 +511,26 @@ Software| Building useful digital solutions
 
 "Imagine → Create → Improve"
 
-I want to continue learning, exploring technology and building digital experiences that are useful and meaningful.
+My goal is to keep learning, exploring technology and creating digital experiences that are useful and meaningful.
 
-My journey is just getting started.
+Don't just use technology. Understand it. Build with it.
 
 ---
 
 🤝 CONNECT WITH PASIYA
 
-┌──────────────────────────────────────┐
-│                                      │
-│          PASIYA OFC                  │
-│                                      │
-│       Developer · Creator            │
-│                                      │
-│       Anuradhapura 🇱🇰               │
-│                                      │
-└──────────────────────────────────────┘
+<div align="center"><a href="https://pasiyaofc.vercel.app">
+<img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-00D9FF?style=for-the-badge&labelColor=101426" />
+</a><a href="https://github.com/PASIYA2009">
+<img src="https://img.shields.io/badge/💻_GITHUB-3824A8?style=for-the-badge&labelColor=101426" />
+</a><br/><br/>
 
-- 🌐 Website: https://pasiyaofc.vercel.app
-- 💻 GitHub: https://github.com/PASIYA2009
-
----
-
-<div align="center">⚡ PASIYA OFC
+PASIYA OFC
 
 "BUILD • CREATE • LEARN • IMPROVE"
 
-Crafted by Pasidu Eshan 🇱🇰
+🇱🇰 Anuradhapura, Sri Lanka
+
+<sub>© 2026 PASIYA OFC · Pasidu Eshan</sub>
 
 </div>
