@@ -1,255 +1,262 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,30:5429FF,65:9B32FF,100:FF3CAC&height=270&section=header&text=PASIYA%20OFC&fontSize=72&fontColor=FFFFFF&fontAlignY=35&desc=PASIDU%20ESHAN%20%7C%20DEVELOPER%20%26%20AI%20CREATOR&descSize=16&descAlignY=56&animation=fadeIn"/><img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=800&size=20&duration=2200&pause=800&color=00F5FF&center=true&vCenter=true&width=700&lines=HELLO%2C+I'M+PASIDU+ESHAN;FULL+STACK+WEB+DEVELOPER;AI+DEVELOPER+%26+TECH+ENTHUSIAST;BUILDING+THE+FUTURE+WITH+CODE;WELCOME+TO+PASIYA+OFC+%E2%9A%A1"/><br/><a href="https://pasiyaofc.vercel.app"><img src="https://img.shields.io/badge/✦_OFFICIAL_WEBSITE-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-<a href="https://github.com/PASIYA2009"><img src="https://img.shields.io/badge/✦_GITHUB-181717?style=for-the-badge&logo=github"/></a>
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:5429FF,100:00E5FF&height=220&section=header&text=PASIYA%20OFC&fontSize=72&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" />PASIYA OFC
 
-<br/><br/>
+"ENGINEERING PROFILE / 2026"
 
-<img src="https://komarev.com/ghpvc/?username=PASIYA2009&style=for-the-badge&color=9B32FF&label=PROFILE+VISITORS"/></div>---
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=Pasidu+Eshan+%7C+Web+Developer;AI+%26+Automation+Enthusiast;Building+Digital+Experiences;Code.+Create.+Learn.+Build." />""Website" (https://img.shields.io/badge/WEBSITE-pasiyaofc.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=white)" (https://pasiyaofc.vercel.app)
+""GitHub" (https://img.shields.io/badge/GITHUB-PASIYA2009-181717?style=for-the-badge&logo=github)" (https://github.com/PASIYA2009)
 
-<div align="center">👑 ABOUT ME
+<img src="https://komarev.com/ghpvc/?username=PASIYA2009&style=for-the-badge&color=5429FF&label=PROFILE+VIEWS" /></div>---
 
-✨ THE PERSON BEHIND PASIYA OFC ✨
+"01 / WHOAMI"
 
-</div><table>
-<tr>
-<td width="65%" valign="middle">👋 HEY THERE! I'M PASIDU
+name: Pasidu Eshan
+brand: PASIYA OFC
+username: PASIYA2009
+role: Web Developer
+location: Anuradhapura, Sri Lanka 🇱🇰
+age: 17+
+website: pasiyaofc.vercel.app
 
-I'm Pasidu Eshan, a young developer and creator from Sri Lanka 🇱🇰.
+interests:
+  - Web Development
+  - Artificial Intelligence
+  - Automation
+  - UI/UX Engineering
+  - Software Development
 
-I'm passionate about technology, programming, modern UI/UX design, web development and artificial intelligence.
+philosophy: "Code. Create. Learn. Build."
+status: "Always Learning"
 
-I love exploring new technologies, developing creative ideas and building beautiful digital experiences.
+I'm Pasidu Eshan, a young developer from Sri Lanka who enjoys building websites, software projects and digital experiences.
 
-My journey is about learning, experimenting and improving every day.
+I explore modern technologies, experiment with creative ideas and continuously improve my development skills.
 
-I don't just imagine ideas. I love bringing them to life through code.
+My goal is to turn ideas into clean, useful and meaningful digital experiences.
 
-</td>
-<td width="35%" align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=200&lines=CREATOR;DEVELOPER;INNOVATOR"/><img src="https://img.shields.io/badge/AGE-17%2B-9B32FF?style=for-the-badge"/><img src="https://img.shields.io/badge/COUNTRY-SRI%20LANKA-FF3CAC?style=for-the-badge"/></td>
-</tr>
-</table>---
+---
 
-<div align="center">💎 PERSONAL PROFILE
+"02 / DIGITAL IDENTITY"
 
-</div><table>
-<tr>
-<td align="center" width="50%"><img src="https://img.shields.io/badge/01-IDENTITY-00E5FF?style=for-the-badge"/>👨‍💻 NAME
+<div align="center"><img src="https://img.shields.io/badge/IDENTITY-PASIYA%20OFC-5429FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-00E5FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FOCUS-DEVELOPMENT-FF3CAC?style=for-the-badge" /></div>Category| Information
+Developer| Pasidu Eshan
+Brand| PASIYA OFC
+GitHub| PASIYA2009
+Country| Sri Lanka 🇱🇰
+City| Anuradhapura
+Main Focus| Web Development
+Interests| AI, Automation, UI/UX
+Website| "pasiyaofc.vercel.app" (https://pasiyaofc.vercel.app)
 
-Pasidu Eshan
+---
 
-</td>
-<td align="center" width="50%"><img src="https://img.shields.io/badge/02-BRAND-9B32FF?style=for-the-badge"/>⚡ BRAND
+"03 / PASIYA DIGITAL ECOSYSTEM"
 
-PASIYA OFC
+<div align="center">One Identity. Multiple Digital Ideas.
 
-</td>
-</tr>
-<tr>
-<td align="center" width="50%"><img src="https://img.shields.io/badge/03-LOCATION-FF3CAC?style=for-the-badge"/>📍 BASE
+</div>The PASIYA digital ecosystem represents my interest in creating useful digital tools, platforms and experiments.
 
-Anuradhapura, Sri Lanka 🇱🇰
+Platform / Project| Category
+PASIYA OFC| Personal Developer Website
+PASIYA API| Developer Platform
+PASIYA AI| Artificial Intelligence
+Past Papers| Education
+WhatsApp Bot| Automation
+QR Editor| Digital Tool
 
-</td>
-<td align="center" width="50%"><img src="https://img.shields.io/badge/04-AGE-00E5FF?style=for-the-badge"/>🎂 AGE
+Explore the ecosystem:
 
-17+
+<div align="center">""Explore Website" (https://img.shields.io/badge/EXPLORE-PASIYA%20OFC-00E5FF?style=for-the-badge&logo=googlechrome)" (https://pasiyaofc.vercel.app)
 
-</td>
-</tr>
-<tr>
-<td align="center" width="50%"><img src="https://img.shields.io/badge/05-ROLE-9B32FF?style=for-the-badge"/>💻 ROLE
+</div>---
 
-Developer & Creator
+"04 / WHAT I DO"
 
-</td>
-<td align="center" width="50%"><img src="https://img.shields.io/badge/06-INTEREST-FF3CAC?style=for-the-badge"/>🧠 INTEREST
+🌐 Web Development
 
-AI & Technology
+Creating modern websites and exploring responsive interfaces, frontend technologies and backend development.
 
-</td>
-</tr>
-</table>---
+🤖 Artificial Intelligence
 
-<div align="center">🚀 WHAT I DO
+Exploring AI-powered applications, intelligent tools and AI integration concepts.
 
-MY DIGITAL UNIVERSE
+⚙️ Automation
 
-</div><table>
-<tr>
-<td align="center" width="50%">🌐
+Interested in automation systems, digital workflows and making repetitive tasks easier.
 
-FULL STACK DEVELOPMENT
+🎨 UI/UX Engineering
 
-Creating modern web applications and digital platforms.
+Exploring modern interfaces, visual design, animations, layouts and user experiences.
 
-</td>
-<td align="center" width="50%">🤖
+💻 Software Development
 
-AI DEVELOPMENT
+Learning how to build useful software and transform ideas into working applications.
 
-Exploring AI technologies and intelligent applications.
+---
 
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">🎨
+"05 / TECHNOLOGY ARSENAL"
 
-UI / UX DESIGN
+FRONTEND ENGINEERING
 
-Designing beautiful, modern and user-friendly interfaces.
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
+</p>BACKEND ENGINEERING
 
-</td>
-<td align="center" width="50%">⚙️
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,python&theme=dark" />
+</p>DATABASE & SERVICES
 
-BACKEND DEVELOPMENT
+<p align="left">
+<img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,mysql&theme=dark" />
+</p>DEVELOPMENT TOOLS
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
+</p>---
+
+"06 / DEVELOPMENT ARCHITECTURE"
+
+My learning direction covers different parts of modern software development.
 
-Building server-side systems, APIs and databases.
+flowchart TD
+    A["💡 IDEA"] --> B["🎨 UI / UX"]
+    B --> C["🌐 FRONTEND"]
+    C --> D["⚙️ BACKEND"]
+    D --> E["🗄️ DATABASE"]
+    E --> F["🔐 SECURITY"]
+    F --> G["🚀 DEPLOYMENT"]
+    G --> H["✨ DIGITAL PRODUCT"]
 
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">🔥
+Development Layers
 
-WEB AUTOMATION
+Layer| Focus
+Interface| HTML, CSS, JavaScript
+Frontend| React, Next.js
+Backend| Node.js, Express, PHP
+Database| MySQL, MongoDB, Firebase
+Deployment| Vercel
+Version Control| Git, GitHub
 
-Exploring automation and smart digital solutions.
+---
 
-</td>
-<td align="center" width="50%">🧩
+"07 / AI & AUTOMATION"
 
-CREATIVE CODING
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=85&text=ARTIFICIAL%20INTELLIGENCE&fontColor=00E5FF&fontSize=23&animation=fadeIn" /></div>Areas I'm interested in exploring:
 
-Turning unique ideas into functional experiences.
+- AI-powered applications
+- AI assistants and chat interfaces
+- API integrations
+- Smart automation
+- Workflow systems
+- Intelligent digital tools
+- AI-assisted development
 
-</td>
-</tr>
-</table>---
+const pasiya = {
+  interests: ["AI", "Automation", "Web Development"],
+  mindset: "Always Learning",
+  mission: "Build Useful Digital Experiences"
+};
 
-<div align="center">⚡ MY TECH ARSENAL
+console.log("Welcome to PASIYA OFC 🚀");
 
-TECHNOLOGIES & TOOLS I EXPLORE
+---
 
-</div>🎨 Frontend Development
+"08 / DESIGN & UI ENGINEERING"
 
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark&perline=4"/></div>⚙️ Backend Development
+I enjoy exploring modern digital design styles.
 
-<div align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,php,python&theme=dark&perline=4"/></div>🗄️ Database & Backend Services
+- Dark UI and developer dashboards
+- Glassmorphism
+- Modern typography
+- Responsive layouts
+- Smooth animations
+- Interactive components
+- Micro-interactions
+- Gradient-based interfaces
 
-<div align="center"><img src="https://skillicons.dev/icons?i=firebase,supabase,mongodb,mysql&theme=dark&perline=4"/></div>🧠 AI & Development Tools
+<div align="center"><img src="https://img.shields.io/badge/DARK%20UI-111827-00E5FF?style=flat-square" />
+<img src="https://img.shields.io/badge/GLASSMORPHISM-5429FF-FFFFFF?style=flat-square" />
+<img src="https://img.shields.io/badge/MOTION-FF3CAC-FFFFFF?style=flat-square" />
+<img src="https://img.shields.io/badge/RESPONSIVE-00A86B-FFFFFF?style=flat-square" /></div>---
 
-<div align="center"><img src="https://skillicons.dev/icons?i=github,vscode,git,vercel&theme=dark&perline=4"/></div>---
+"09 / DEVELOPMENT WORKFLOW"
 
-<div align="center">🧠 AI & NEXT-GEN TECHNOLOGY
+flowchart LR
+    A["Research"] --> B["Plan"]
+    B --> C["Design"]
+    C --> D["Develop"]
+    D --> E["Test"]
+    E --> F["Deploy"]
+    F --> G["Improve"]
 
-<img src="https://img.shields.io/badge/AI-ARTIFICIAL%20INTELLIGENCE-9B32FF?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLM-AI%20INTEGRATION-00E5FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/GENERATIVE%20AI-EXPLORER-FF3CAC?style=for-the-badge"/></div><table>
-<tr>
-<td width="50%" align="center">🤖 AI DEVELOPMENT
+My development mindset:
 
-Exploring AI-powered applications, intelligent assistants and AI integration.
+1. Understand the idea.
+2. Research possible solutions.
+3. Plan the structure.
+4. Design the interface.
+5. Develop the functionality.
+6. Test and improve.
+7. Deploy and learn.
 
-</td>
-<td width="50%" align="center">🧠 PROMPT ENGINEERING
+---
 
-Exploring prompts, AI workflows and creative automation.
+"10 / CURRENT DIRECTION"
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">⚡ AI API INTEGRATION
+Area| Direction
+Web Development| Learning modern web technologies
+AI| Exploring AI integration
+Automation| Understanding workflow automation
+UI/UX| Improving interface design
+Backend| Learning server-side development
+Databases| Exploring data management
+Software| Building useful digital experiences
 
-Connecting applications with AI services and APIs.
+---
 
-</td>
-<td width="50%" align="center">🚀 FUTURE TECHNOLOGY
+"11 / GITHUB ANALYTICS"
 
-Learning about emerging technologies and AI innovation.
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=PASIYA2009&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=FF3CAC" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PASIYA2009&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" /><br/><img width="90%" src="https://streak-stats.demolab.com?user=PASIYA2009&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=FF3CAC&currStreakLabel=00E5FF" /></div>---
 
-</td>
-</tr>
-</table>---
+"12 / CONTRIBUTION ACTIVITY"
 
-<div align="center">🎯 MY GOALS & AMBITIONS
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PASIYA2009&bg_color=0D1117&color=00E5FF&line=5429FF&point=FF3CAC&area=true&hide_border=true" /></div>---
 
-</div><table>
-<tr>
-<td align="center" width="33%">01 ⚡
+"13 / GITHUB TROPHIES"
 
-MASTER DEVELOPMENT
+<div align="center"><img width="95%" src="https://github-profile-trophy.vercel.app/?username=PASIYA2009&theme=algolia&no-frame=true&no-bg=true&margin-w=5&column=6" /></div>---
 
-Improve my frontend and backend skills.
+"14 / FAQ"
 
-</td>
-<td align="center" width="33%">02 🧠
+Who is PASIYA OFC?
 
-EXPLORE AI
+PASIYA OFC is my personal developer identity and digital brand.
 
-Build intelligent digital experiences.
+Where are you from?
 
-</td>
-<td align="center" width="33%">03 🚀
+I'm from Anuradhapura, Sri Lanka 🇱🇰.
 
-CREATE IMPACT
+What do you focus on?
 
-Turn creative ideas into useful products.
+Web development, AI, automation and modern digital experiences.
 
-</td>
-</tr>
-</table>---
+Where can I find your website?
 
-<div align="center">💜 MY CREATIVE PERSONALITY
+Visit "pasiyaofc.vercel.app" (https://pasiyaofc.vercel.app).
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=19&duration=2800&pause=1000&color=FF3CAC&center=true&vCenter=true&width=600&lines=THINK+DIFFERENTLY;DESIGN+BEAUTIFULLY;CODE+SMARTER;BUILD+SOMETHING+AMAZING"/></div><table>
-<tr>
-<td align="center" width="25%">💡
+---
 
-CREATIVITY
+"15 / CONNECT"
 
-</td>
-<td align="center" width="25%">🔥
+<div align="center">Let's Connect & Explore Technology.
 
-PASSION
+""Website" (https://img.shields.io/badge/OFFICIAL%20WEBSITE-00E5FF?style=for-the-badge&logo=vercel&logoColor=black)" (https://pasiyaofc.vercel.app)
 
-</td>
-<td align="center" width="25%">⚡
+""GitHub" (https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github)" (https://github.com/PASIYA2009)
 
-INNOVATION
+<br/>PASIYA OFC — Code. Create. Learn. Build.
 
-</td>
-<td align="center" width="25%">🚀
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Building+My+Digital+Journey;Learning+Every+Day;Future+Starts+With+An+Idea" /><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:5429FF,100:FF3CAC&height=120&section=footer" /><sub>© 2026 PASIYA OFC | Pasidu Eshan 🇱🇰</sub>
 
-GROWTH
-
-</td>
-</tr>
-</table>---
-
-<div align="center">🏆 GITHUB ACHIEVEMENTS
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=PASIYA2009&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=2&column=4"/></div>---
-
-<div align="center">📊 GITHUB ANALYTICS
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=PASIYA2009&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=00F5FF&icon_color=FF3CAC&text_color=FFFFFF"/><br/><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PASIYA2009&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=080D1A&title_color=00F5FF&text_color=FFFFFF"/><br/><img width="100%" src="https://streak-stats.demolab.com?user=PASIYA2009&theme=tokyonight&hide_border=true&background=080D1A&ring=00F5FF&fire=FF3CAC&currStreakLabel=00F5FF"/></div>---
-
-<div align="center">🌌 CODING ACTIVITY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PASIYA2009&bg_color=080D1A&color=00F5FF&line=9B32FF&point=FF3CAC&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY"/></div>---
-
-<div align="center">💬 MY DEVELOPER QUOTE
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1300&color=00E5FF&center=true&vCenter=true&width=650&lines=Dream+big.+Build+bigger.;Code+is+my+creative+language.;Innovation+starts+with+curiosity.;Never+stop+learning.+Never+stop+building."/></div>---
-
-<div align="center">🌍 CONNECT WITH ME
-
-<a href="https://github.com/PASIYA2009">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20ME-181717?style=for-the-badge&logo=github"/>
-</a><a href="https://pasiyaofc.vercel.app">
-<img src="https://img.shields.io/badge/WEBSITE-VISIT%20NOW-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a><br/><br/>
-
-📍 ANURADHAPURA, SRI LANKA 🇱🇰
-
-⚡ PASIYA OFC | PASIDU ESHAN
-
-<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,30:5429FF,70:9B32FF,100:FF3CAC&height=190&section=footer&text=THANKS%20FOR%20VISITING&fontSize=27&fontColor=FFFFFF&animation=fadeIn"/></div>
+</div>
