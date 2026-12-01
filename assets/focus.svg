@@ -1,35 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580">
-<defs><style>
-        .motion-glow{animation:glowPulse 3.6s ease-in-out infinite}
-        @keyframes glowPulse{0%,100%{opacity:.25}50%{opacity:.85}}
-        </style><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#17112b"/></linearGradient><linearGradient id="line"><stop stop-color="#00e5ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect width="1200" height="580" rx="30" fill="url(#bg)"/><rect x="2" y="2" width="1196" height="576" rx="28" fill="none" stroke="#28334e" stroke-width="2"/>
-<circle cx="1080" cy="45" r="100" fill="#7c3aed" opacity=".10"/><circle cx="1120" cy="65" r="55" fill="#00d9ff" opacity=".08"/>
-<text x="54" y="62" fill="#67e8f9" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">PASIYA OFC  /  DIGITAL PROFILE</text>
-<text x="54" y="118" fill="#ffffff" font-family="Arial,sans-serif" font-size="42" font-weight="700">CURRENT LEARNING PATH</text>
-<text x="56" y="153" fill="#9ba9c5" font-family="Arial,sans-serif" font-size="19">Things I am exploring and improving right now.</text>
-<rect x="34.0" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="35.0" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="58.0" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">FRONTEND</text>
-<text x="58.0" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Modern layouts and responsive interfaces</text>
-<text x="58.0" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">GROWING SKILLS</text>
-<rect x="418.6666666666667" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="419.6666666666667" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="442.6666666666667" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">BACKEND</text>
-<text x="442.6666666666667" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">APIs, server logic and databases</text>
-<text x="442.6666666666667" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">GROWING SKILLS</text>
-<rect x="803.3333333333334" y="185.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="804.3333333333334" y="186.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="827.3333333333334" y="228.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">AI &amp; APIS</text>
-<text x="827.3333333333334" y="263.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">AI concepts and useful integrations</text>
-<text x="827.3333333333334" y="335.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">EXPERIMENTING</text>
-<rect x="34.0" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="35.0" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="58.0" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">AUTOMATION</text>
-<text x="58.0" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Workflow ideas and practical scripts</text>
-<text x="58.0" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">EXPERIMENTING</text>
-<rect x="418.6666666666667" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="419.6666666666667" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="442.6666666666667" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">UI / UX</text>
-<text x="442.6666666666667" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Visual hierarchy and interaction design</text>
-<text x="442.6666666666667" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">ALWAYS REFINING</text>
-<rect x="803.3333333333334" y="377.0" width="362.6666666666667" height="170.0" rx="20" fill="#111a2d" stroke="#33415f" stroke-width="1.5"/><rect x="804.3333333333334" y="378.0" width="360.6666666666667" height="5" rx="3" fill="url(#line)"/>
-<text x="827.3333333333334" y="420.0" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">FOUNDATIONS</text>
-<text x="827.3333333333334" y="455.0" fill="#b9c5dc" font-family="Arial,sans-serif" font-size="17">Stronger software engineering basics</text>
-<text x="827.3333333333334" y="527.0" fill="#67e8f9" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">LONG-TERM GROWTH</text>
-<text x="600" y="566" text-anchor="middle" fill="#66738e" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">LEARN  •  BUILD  •  CREATE  •  IMPROVE</text><circle class="motion-glow" cx="94%" cy="12%" r="34" fill="#00d9ff" opacity=".08"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="372" viewBox="0 0 900 372" role="img" aria-label="Current learning path with animated progress bars">
+<title>Current learning path with animated progress bars</title>
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+</defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}45%,100%{transform:translateX(1100px)}}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect width="900" height="372" rx="22" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/><circle cx="820" cy="40" r="110" fill="#a78bfa" opacity=".07"/><g class="rise" style="animation-delay:0.0s">
+<text x="32" y="56" font-size="25" font-weight="800" fill="#f1f5ff">Web development</text>
+<text x="868" y="56" text-anchor="end" font-size="16" fill="#9aa8cc">React · Next.js · responsive UI</text>
+<rect x="32" y="74" width="640" height="12" rx="6" fill="#18224a"/>
+<rect x="32" y="74" width="0" height="12" rx="6" fill="#22d3ee" filter="url(#glow)"><animate attributeName="width" values="0;499;499;0" keyTimes="0;.35;.9;1" dur="7s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect x="716" y="66" width="152" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".7"/>
+<text class="m" x="792" y="85" text-anchor="middle" font-size="12.5" letter-spacing="2" fill="#22d3ee">PRACTICING</text></g><g class="rise" style="animation-delay:0.15s">
+<text x="32" y="140" font-size="25" font-weight="800" fill="#f1f5ff">AI &amp; APIs</text>
+<text x="868" y="140" text-anchor="end" font-size="16" fill="#9aa8cc">Assistants · integrations</text>
+<rect x="32" y="158" width="640" height="12" rx="6" fill="#18224a"/>
+<rect x="32" y="158" width="0" height="12" rx="6" fill="#a78bfa" filter="url(#glow)"><animate attributeName="width" values="0;352;352;0" keyTimes="0;.35;.9;1" dur="7s" begin="0.35s" repeatCount="indefinite"/></rect>
+<rect x="716" y="150" width="152" height="28" rx="14" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".7"/>
+<text class="m" x="792" y="169" text-anchor="middle" font-size="12.5" letter-spacing="2" fill="#a78bfa">EXPLORING</text></g><g class="rise" style="animation-delay:0.3s">
+<text x="32" y="224" font-size="25" font-weight="800" fill="#f1f5ff">Automation</text>
+<text x="868" y="224" text-anchor="end" font-size="16" fill="#9aa8cc">Scripts · workflows · tools</text>
+<rect x="32" y="242" width="640" height="12" rx="6" fill="#18224a"/>
+<rect x="32" y="242" width="0" height="12" rx="6" fill="#f472b6" filter="url(#glow)"><animate attributeName="width" values="0;410;410;0" keyTimes="0;.35;.9;1" dur="7s" begin="0.7s" repeatCount="indefinite"/></rect>
+<rect x="716" y="234" width="152" height="28" rx="14" fill="#f472b6" fill-opacity=".1" stroke="#f472b6" stroke-opacity=".7"/>
+<text class="m" x="792" y="253" text-anchor="middle" font-size="12.5" letter-spacing="2" fill="#f472b6">EXPERIMENTING</text></g><g class="rise" style="animation-delay:0.44999999999999996s">
+<text x="32" y="308" font-size="25" font-weight="800" fill="#f1f5ff">UI / UX &amp; motion</text>
+<text x="868" y="308" text-anchor="end" font-size="16" fill="#9aa8cc">Glass UI · micro-interactions</text>
+<rect x="32" y="326" width="640" height="12" rx="6" fill="#18224a"/>
+<rect x="32" y="326" width="0" height="12" rx="6" fill="#fbbf24" filter="url(#glow)"><animate attributeName="width" values="0;448;448;0" keyTimes="0;.35;.9;1" dur="7s" begin="1.0499999999999998s" repeatCount="indefinite"/></rect>
+<rect x="716" y="318" width="152" height="28" rx="14" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".7"/>
+<text class="m" x="792" y="337" text-anchor="middle" font-size="12.5" letter-spacing="2" fill="#fbbf24">REFINING</text></g>
+</svg>

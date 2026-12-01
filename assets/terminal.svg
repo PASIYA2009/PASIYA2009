@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="372" viewBox="0 0 900 372" role="img" aria-label="Animated terminal showing who Pasidu Eshan is">
+<title>Animated terminal showing who Pasidu Eshan is</title>
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="tw"><rect width="900" height="372" rx="20"/></clipPath>
+</defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}45%,100%{transform:translateX(1100px)}}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<rect width="900" height="372" rx="20" fill="#0a1124" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#tw)"><rect width="900" height="48" fill="#111b38"/>
+<circle cx="28" cy="24" r="7" fill="#f87171"/><circle cx="52" cy="24" r="7" fill="#fbbf24"/><circle cx="76" cy="24" r="7" fill="#34d399"/>
+<text class="m" x="450" y="30" text-anchor="middle" font-size="15" fill="#9aa8cc">pasiya@ofc:~/profile</text>
+<circle cx="760" cy="300" r="130" fill="#a78bfa" opacity=".06"/><circle cx="820" cy="120" r="70" fill="#22d3ee" opacity=".06"/></g><clipPath id="r14"><rect x="30" y="76" height="34" width="0"><animate attributeName="width" values="0;0;115.6;115.6;0;0" keyTimes="0;0.04;0.095;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="100" font-size="22" fill="#f472b6" clip-path="url(#r14)" font-weight="700">$</text><text class="m" x="62.4" y="100" font-size="22" fill="#f1f5ff" clip-path="url(#r14)">whoami</text><clipPath id="r15"><rect x="30" y="116" height="34" width="0"><animate attributeName="width" values="0;0;696.4;696.4;0;0" keyTimes="0;0.125;0.17;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="140" font-size="22" fill="#34d399" clip-path="url(#r15)" xml:space="preserve">    pasidu_eshan  //  digital creator  //  sri lanka</text><clipPath id="r16"><rect x="30" y="156" height="34" width="0"><animate attributeName="width" values="0;0;234.4;234.4;0;0" keyTimes="0;0.21;0.265;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="180" font-size="22" fill="#22d3ee" clip-path="url(#r16)" font-weight="700">$</text><text class="m" x="62.4" y="180" font-size="22" fill="#f1f5ff" clip-path="url(#r16)">cat mindset.txt</text><clipPath id="r17"><rect x="30" y="196" height="34" width="0"><animate attributeName="width" values="0;0;524.8;524.8;0;0" keyTimes="0;0.295;0.34;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="220" font-size="22" fill="#fbbf24" clip-path="url(#r17)" xml:space="preserve">    learning  ·  building  ·  improving</text><clipPath id="r18"><rect x="30" y="236" height="34" width="0"><animate attributeName="width" values="0;0;208.0;208.0;0;0" keyTimes="0;0.38;0.435;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="260" font-size="22" fill="#f472b6" clip-path="url(#r18)" font-weight="700">$</text><text class="m" x="62.4" y="260" font-size="22" fill="#f1f5ff" clip-path="url(#r18)">ls interests/</text><clipPath id="r19"><rect x="30" y="276" height="34" width="0"><animate attributeName="width" values="0;0;498.4;498.4;0;0" keyTimes="0;0.465;0.51;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="300" font-size="22" fill="#f472b6" clip-path="url(#r19)" xml:space="preserve">    web/   ai/   automation/   ui-ux/</text><clipPath id="r20"><rect x="30" y="316" height="34" width="0"><animate attributeName="width" values="0;0;36.4;36.4;0;0" keyTimes="0;0.55;0.57;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></clipPath><text class="m" x="36" y="340" font-size="22" fill="#22d3ee" clip-path="url(#r20)" font-weight="700">$</text><g class="blink"><rect x="62.4" y="320" width="12" height="26" fill="#22d3ee"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.55;0.57;0.92;0.96;1" dur="20s" repeatCount="indefinite"/></rect></g>
+</svg>

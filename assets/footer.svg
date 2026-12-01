@@ -1,10 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
-<defs><style>
-        .motion-glow{animation:glowPulse 3.6s ease-in-out infinite}
-        @keyframes glowPulse{0%,100%{opacity:.25}50%{opacity:.85}}
-        </style><linearGradient id="g"><stop stop-color="#00E5FF"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#FF3CAC"/></linearGradient></defs>
-<rect width="1200" height="150" rx="20" fill="#090E1C"/>
-<path d="M0 20 Q300 100 600 30 T1200 25" fill="none" stroke="url(#g)" stroke-width="3"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 20 Q300 100 600 30 T1200 25;M0 55 Q300 -10 600 75 T1200 40;M0 20 Q300 100 600 30 T1200 25"/></path>
-<text x="600" y="92" text-anchor="middle" font-family="Segoe UI,Arial" font-size="28" font-weight="700" fill="#F4F7FF" letter-spacing="4">PASIYA OFC</text>
-<text x="600" y="120" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12" fill="#00E5FF" letter-spacing="3">IMAGINE · CREATE · IMPROVE</text>
-<circle class="motion-glow" cx="94%" cy="12%" r="34" fill="#00d9ff" opacity=".08"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="PASIYA OFC footer">
+<title>PASIYA OFC footer</title>
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="fc"><rect width="900" height="210" rx="28"/></clipPath>
+</defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}45%,100%{transform:translateX(1100px)}}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.w1{animation:w1 9s linear infinite}.w2{animation:w1 14s linear infinite reverse}.w3{animation:w1 20s linear infinite}
+@keyframes w1{to{transform:translateX(-900px)}}</style>
+<g clip-path="url(#fc)"><rect width="900" height="210" fill="#0a1024"/>
+<g class="w3"><path d="M0,146 L0,162.0 L20,162.0 L40,161.7 L60,161.0 L80,160.1 L100,159.0 L120,157.5 L140,155.9 L160,154.0 L180,152.0 L200,149.9 L220,147.7 L240,145.5 L260,143.2 L280,141.1 L300,139.0 L320,137.1 L340,135.3 L360,133.8 L380,132.4 L400,131.4 L420,130.6 L440,130.2 L460,130.0 L480,130.2 L500,130.6 L520,131.4 L540,132.4 L560,133.7 L580,135.3 L600,137.0 L620,139.0 L640,141.0 L660,143.2 L680,145.4 L700,147.7 L720,149.9 L740,152.0 L760,154.0 L780,155.8 L800,157.5 L820,158.9 L840,160.1 L860,161.0 L880,161.6 L900,162.0 L920,162.0 L940,161.7 L960,161.0 L980,160.1 L1000,159.0 L1020,157.5 L1040,155.9 L1060,154.0 L1080,152.0 L1100,149.9 L1120,147.7 L1140,145.5 L1160,143.2 L1180,141.1 L1200,139.0 L1220,137.1 L1240,135.3 L1260,133.8 L1280,132.4 L1300,131.4 L1320,130.6 L1340,130.2 L1360,130.0 L1380,130.2 L1400,130.6 L1420,131.4 L1440,132.4 L1460,133.7 L1480,135.3 L1500,137.0 L1520,139.0 L1540,141.0 L1560,143.2 L1580,145.4 L1600,147.7 L1620,149.9 L1640,152.0 L1660,154.0 L1680,155.8 L1700,157.5 L1720,158.9 L1740,160.1 L1760,161.0 L1780,161.6 L1800,162.0 L1800,210 L0,210 Z" fill="#f472b6" opacity=".12"/></g>
+<g class="w2"><path d="M0,158 L0,170.9 L20,172.5 L40,173.9 L60,174.9 L80,175.6 L100,176.0 L120,176.0 L140,175.6 L160,174.9 L180,173.9 L200,172.6 L220,171.0 L240,169.1 L260,167.0 L280,164.8 L300,162.4 L320,159.9 L340,157.4 L360,154.9 L380,152.5 L400,150.2 L420,148.0 L440,146.0 L460,144.2 L480,142.8 L500,141.6 L520,140.7 L540,140.2 L560,140.0 L580,140.2 L600,140.7 L620,141.5 L640,142.7 L660,144.2 L680,145.9 L700,147.9 L720,150.1 L740,152.4 L760,154.8 L780,157.3 L800,159.8 L820,162.3 L840,164.7 L860,167.0 L880,169.0 L900,170.9 L920,172.5 L940,173.9 L960,174.9 L980,175.6 L1000,176.0 L1020,176.0 L1040,175.6 L1060,174.9 L1080,173.9 L1100,172.6 L1120,171.0 L1140,169.1 L1160,167.0 L1180,164.8 L1200,162.4 L1220,159.9 L1240,157.4 L1260,154.9 L1280,152.5 L1300,150.2 L1320,148.0 L1340,146.0 L1360,144.2 L1380,142.8 L1400,141.6 L1420,140.7 L1440,140.2 L1460,140.0 L1480,140.2 L1500,140.7 L1520,141.5 L1540,142.7 L1560,144.2 L1580,145.9 L1600,147.9 L1620,150.1 L1640,152.4 L1660,154.8 L1680,157.3 L1700,159.8 L1720,162.3 L1740,164.7 L1760,167.0 L1780,169.0 L1800,170.9 L1800,210 L0,210 Z" fill="#a78bfa" opacity=".16"/></g>
+<g class="w1"><path d="M0,172 L0,172.0 L20,174.2 L40,176.4 L60,178.5 L80,180.5 L100,182.3 L120,183.9 L140,185.3 L160,186.4 L180,187.2 L200,187.8 L220,188.0 L240,187.9 L260,187.5 L280,186.8 L300,185.9 L320,184.6 L340,183.1 L360,181.4 L380,179.5 L400,177.5 L420,175.3 L440,173.1 L460,170.9 L480,168.7 L500,166.5 L520,164.5 L540,162.6 L560,160.9 L580,159.4 L600,158.1 L620,157.2 L640,156.5 L660,156.1 L680,156.0 L700,156.2 L720,156.8 L740,157.6 L760,158.7 L780,160.1 L800,161.7 L820,163.5 L840,165.5 L860,167.6 L880,169.8 L900,172.0 L920,174.2 L940,176.4 L960,178.5 L980,180.5 L1000,182.3 L1020,183.9 L1040,185.3 L1060,186.4 L1080,187.2 L1100,187.8 L1120,188.0 L1140,187.9 L1160,187.5 L1180,186.8 L1200,185.9 L1220,184.6 L1240,183.1 L1260,181.4 L1280,179.5 L1300,177.5 L1320,175.3 L1340,173.1 L1360,170.9 L1380,168.7 L1400,166.5 L1420,164.5 L1440,162.6 L1460,160.9 L1480,159.4 L1500,158.1 L1520,157.2 L1540,156.5 L1560,156.1 L1580,156.0 L1600,156.2 L1620,156.8 L1640,157.6 L1660,158.7 L1680,160.1 L1700,161.7 L1720,163.5 L1740,165.5 L1760,167.6 L1780,169.8 L1800,172.0 L1800,210 L0,210 Z" fill="#22d3ee" opacity=".2"/></g></g>
+<rect x="1.5" y="1.5" width="897" height="207" rx="27" fill="none" stroke="url(#flow)" stroke-width="2"/>
+<text x="450" y="84" text-anchor="middle" font-size="56" font-weight="800" letter-spacing="6" fill="url(#flow)" filter="url(#glow)">PASIYA OFC</text>
+<text class="m" x="450" y="122" text-anchor="middle" font-size="16" letter-spacing="7" fill="#22d3ee">IMAGINE  ·  CREATE  ·  IMPROVE</text>
+<text x="450" y="190" text-anchor="middle" font-size="15" fill="#cbd5f5">© 2026 Pasidu Eshan  ·  Made with curiosity in Sri Lanka</text>
+</svg>

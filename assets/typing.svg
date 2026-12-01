@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-label="Typing animation: Hi, I'm Pasidu Eshan. I build web experiences, explore AI, automation and UI UX">
+<title>Typing animation: Hi, I'm Pasidu Eshan. I build web experiences, explore AI, automation and UI UX</title>
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+</defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}45%,100%{transform:translateX(1100px)}}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<clipPath id="t1"><rect x="148.5" y="8" height="52" width="0"><animate attributeName="width" values="0;595.0;595.0;0;0" keyTimes="0.0;0.11;0.22;0.25;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text class="m" x="152.5" y="44" font-size="28" textLength="595.0" lengthAdjust="spacing" fill="#22d3ee" clip-path="url(#t1)">Hi, I'm Pasidu Eshan from Sri Lanka</text>
+<g class="blink"><rect y="16" width="3" height="32" fill="#22d3ee"><animate attributeName="x" values="152.5;747.5;747.5;152.5;152.5" keyTimes="0.0;0.11;0.22;0.25;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0.0;0.11;0.22;0.25;1" dur="16s" repeatCount="indefinite"/></rect></g><clipPath id="t2"><rect x="97.5" y="8" height="52" width="0"><animate attributeName="width" values="0;0;697.0;697.0;0;0" keyTimes="0;0.25;0.36;0.47;0.5;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text class="m" x="101.5" y="44" font-size="28" textLength="697.0" lengthAdjust="spacing" fill="#a78bfa" clip-path="url(#t2)">I build clean, responsive web experiences</text>
+<g class="blink"><rect y="16" width="3" height="32" fill="#a78bfa"><animate attributeName="x" values="101.5;101.5;798.5;798.5;101.5;101.5" keyTimes="0;0.25;0.36;0.47;0.5;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.36;0.47;0.5;1" dur="16s" repeatCount="indefinite"/></rect></g><clipPath id="t3"><rect x="140.0" y="8" height="52" width="0"><animate attributeName="width" values="0;0;612.0;612.0;0;0" keyTimes="0;0.5;0.61;0.72;0.75;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text class="m" x="144.0" y="44" font-size="28" textLength="612.0" lengthAdjust="spacing" fill="#f472b6" clip-path="url(#t3)">Exploring AI, automation and UI / UX</text>
+<g class="blink"><rect y="16" width="3" height="32" fill="#f472b6"><animate attributeName="x" values="144.0;144.0;756.0;756.0;144.0;144.0" keyTimes="0;0.5;0.61;0.72;0.75;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.61;0.72;0.75;1" dur="16s" repeatCount="indefinite"/></rect></g><clipPath id="t4"><rect x="191.0" y="8" height="52" width="0"><animate attributeName="width" values="0;0;510.0;510.0;0" keyTimes="0;0.75;0.86;0.97;1.0" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+<text class="m" x="195.0" y="44" font-size="28" textLength="510.0" lengthAdjust="spacing" fill="#fbbf24" clip-path="url(#t4)">Imagine  ·  Create  ·  Improve</text>
+<g class="blink"><rect y="16" width="3" height="32" fill="#fbbf24"><animate attributeName="x" values="195.0;195.0;705.0;705.0;195.0" keyTimes="0;0.75;0.86;0.97;1.0" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.86;0.97;1.0" dur="16s" repeatCount="indefinite"/></rect></g>
+</svg>

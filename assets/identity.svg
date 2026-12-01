@@ -1,30 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="225" viewBox="0 0 540 225">
-    <defs>
-      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101629"/><stop offset="1" stop-color="#080D19"/></linearGradient>
-      <linearGradient id="edge"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-      <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      <style>
-        .title{font:700 22px 'Segoe UI',Arial;fill:#F4F7FF;letter-spacing:1px}
-        .sub{font:12px 'Segoe UI',Arial;fill:#00E5FF;letter-spacing:2px}
-        .body{font:14px 'Segoe UI',Arial;fill:#B9C4D8}
-        .btn{font:700 11px 'Segoe UI',Arial;fill:#EAFBFF;letter-spacing:1px}
-      </style>
-    </defs>
-    <rect x="2" y="2" width="536" height="221" rx="20" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
-    <circle cx="505" cy="30" r="70" fill="#00E5FF" opacity=".055"/>
-    <circle cx="505" cy="30" r="45" fill="none" stroke="#00E5FF" stroke-opacity=".24">
-      <animate attributeName="r" values="35;58;35" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".15;.5;.15" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <rect x="22" y="23" width="5" height="25" rx="2.5" fill="#00E5FF" filter="url(#glow)"/>
-    <text x="40" y="42" class="sub">01 / IDENTITY</text>
-    <text x="28" y="82" class="title">PASIDU ESHAN</text>
-    <text x="28" y="112" class="body">17+  ·  Anuradhapura, Sri Lanka 🇱🇰</text><text x="28" y="137" class="body">Personal brand: PASIYA OFC</text><text x="28" y="162" class="body">Exploring technology through building</text><text x="28" y="187" class="body">Focus: web, AI, automation &amp; design</text>
-    
-    <path d="M28 213 H512" stroke="#00E5FF" stroke-opacity=".24" stroke-dasharray="3 7">
-      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
-    </path>
-    
-      <animate attributeName="opacity" values=".72;1;.72" dur="5s" repeatCount="indefinite"/>
-    
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="414" viewBox="0 0 900 414" role="img" aria-label="About Pasidu Eshan: name, brand, location, age, mindset and interests">
+<title>About Pasidu Eshan: name, brand, location, age, mindset and interests</title>
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1800 0" dur="10s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="shg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+
+</defs>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Roboto,'Noto Sans',Arial,sans-serif}.m{font-family:'JetBrains Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace}
+.rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.shine{animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(0)}45%,100%{transform:translateX(1100px)}}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.pulse{animation:pl 2.4s ease-in-out infinite}
+@keyframes pl{0%,100%{opacity:.35}50%{opacity:1}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.spinr{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<g class="rise" style="animation-delay:0.00s">
+<clipPath id="c21"><rect x="0" y="0" width="432" height="126" rx="20"/></clipPath>
+<rect x="0" y="0" width="432" height="126" rx="20" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#c21)">
+<circle cx="402" cy="20" r="90" fill="#22d3ee" opacity=".09"/>
+<rect x="0" y="0" width="432" height="4" fill="#22d3ee"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect>
+<rect class="shine" x="-170" y="0" width="110" height="126" fill="url(#shg)" style="animation-delay:0.0s"/>
+<text x="410" y="112" text-anchor="end" font-size="76" font-weight="800" fill="#22d3ee" opacity=".07">01</text>
+<circle cx="30" cy="34" r="5" fill="#22d3ee" class="pulse"/>
+<text class="m" x="46" y="39" font-size="14" letter-spacing="3.5" fill="#22d3ee">NAME</text>
+<text x="28" y="82" font-size="30" font-weight="800" fill="#f1f5ff">Pasidu Eshan</text>
+<text class="m" x="28" y="108" font-size="12.5" letter-spacing="2.5" fill="#9aa8cc">PERSONAL IDENTITY</text>
+</g></g><g class="rise" style="animation-delay:0.12s">
+<clipPath id="c22"><rect x="468" y="0" width="432" height="126" rx="20"/></clipPath>
+<rect x="468" y="0" width="432" height="126" rx="20" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#c22)">
+<circle cx="870" cy="20" r="90" fill="#a78bfa" opacity=".09"/>
+<rect x="468" y="0" width="432" height="4" fill="#a78bfa"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="0.3s" repeatCount="indefinite"/></rect>
+<rect class="shine" x="298" y="0" width="110" height="126" fill="url(#shg)" style="animation-delay:0.9s"/>
+<text x="878" y="112" text-anchor="end" font-size="76" font-weight="800" fill="#a78bfa" opacity=".07">02</text>
+<circle cx="498" cy="34" r="5" fill="#a78bfa" class="pulse"/>
+<text class="m" x="514" y="39" font-size="14" letter-spacing="3.5" fill="#a78bfa">BRAND</text>
+<text x="496" y="82" font-size="30" font-weight="800" fill="#f1f5ff">PASIYA OFC</text>
+<text class="m" x="496" y="108" font-size="12.5" letter-spacing="2.5" fill="#9aa8cc">CREATOR BRAND</text>
+</g></g><g class="rise" style="animation-delay:0.24s">
+<clipPath id="c23"><rect x="0" y="144" width="432" height="126" rx="20"/></clipPath>
+<rect x="0" y="144" width="432" height="126" rx="20" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#c23)">
+<circle cx="402" cy="164" r="90" fill="#f472b6" opacity=".09"/>
+<rect x="0" y="144" width="432" height="4" fill="#f472b6"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect>
+<rect class="shine" x="-170" y="144" width="110" height="126" fill="url(#shg)" style="animation-delay:1.8s"/>
+<text x="410" y="256" text-anchor="end" font-size="76" font-weight="800" fill="#f472b6" opacity=".07">03</text>
+<circle cx="30" cy="178" r="5" fill="#f472b6" class="pulse"/>
+<text class="m" x="46" y="183" font-size="14" letter-spacing="3.5" fill="#f472b6">LOCATION</text>
+<text x="28" y="226" font-size="26" font-weight="800" fill="#f1f5ff">Anuradhapura, Sri Lanka</text>
+<text class="m" x="28" y="252" font-size="12.5" letter-spacing="2.5" fill="#9aa8cc">BASED IN SRI LANKA</text>
+</g></g><g class="rise" style="animation-delay:0.36s">
+<clipPath id="c24"><rect x="468" y="144" width="432" height="126" rx="20"/></clipPath>
+<rect x="468" y="144" width="432" height="126" rx="20" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#c24)">
+<circle cx="870" cy="164" r="90" fill="#fbbf24" opacity=".09"/>
+<rect x="468" y="144" width="432" height="4" fill="#fbbf24"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="0.9s" repeatCount="indefinite"/></rect>
+<rect class="shine" x="298" y="144" width="110" height="126" fill="url(#shg)" style="animation-delay:2.7s"/>
+<text x="878" y="256" text-anchor="end" font-size="76" font-weight="800" fill="#fbbf24" opacity=".07">04</text>
+<circle cx="498" cy="178" r="5" fill="#fbbf24" class="pulse"/>
+<text class="m" x="514" y="183" font-size="14" letter-spacing="3.5" fill="#fbbf24">AGE</text>
+<text x="496" y="226" font-size="30" font-weight="800" fill="#f1f5ff">17+</text>
+<text class="m" x="496" y="252" font-size="12.5" letter-spacing="2.5" fill="#9aa8cc">YOUNG CREATOR</text>
+</g></g><g class="rise" style="animation-delay:0.48s">
+<clipPath id="c25"><rect x="0" y="288" width="432" height="126" rx="20"/></clipPath>
+<rect x="0" y="288" width="432" height="126" rx="20" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#c25)">
+<circle cx="402" cy="308" r="90" fill="#34d399" opacity=".09"/>
+<rect x="0" y="288" width="432" height="4" fill="#34d399"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="1.2s" repeatCount="indefinite"/></rect>
+<rect class="shine" x="-170" y="288" width="110" height="126" fill="url(#shg)" style="animation-delay:3.6s"/>
+<text x="410" y="400" text-anchor="end" font-size="76" font-weight="800" fill="#34d399" opacity=".07">05</text>
+<circle cx="30" cy="322" r="5" fill="#34d399" class="pulse"/>
+<text class="m" x="46" y="327" font-size="14" letter-spacing="3.5" fill="#34d399">MINDSET</text>
+<text x="28" y="370" font-size="19" font-weight="800" fill="#f1f5ff">Learning · Building · Improving</text>
+<text class="m" x="28" y="396" font-size="12.5" letter-spacing="2.5" fill="#9aa8cc">LEARN. BUILD. IMPROVE.</text>
+</g></g><g class="rise" style="animation-delay:0.60s">
+<clipPath id="c26"><rect x="468" y="288" width="432" height="126" rx="20"/></clipPath>
+<rect x="468" y="288" width="432" height="126" rx="20" fill="#0f1730" stroke="#26335a" stroke-width="1.5"/>
+<g clip-path="url(#c26)">
+<circle cx="870" cy="308" r="90" fill="#60a5fa" opacity=".09"/>
+<rect x="468" y="288" width="432" height="4" fill="#60a5fa"><animate attributeName="opacity" values=".5;1;.5" dur="3s" begin="1.5s" repeatCount="indefinite"/></rect>
+<rect class="shine" x="298" y="288" width="110" height="126" fill="url(#shg)" style="animation-delay:4.5s"/>
+<text x="878" y="400" text-anchor="end" font-size="76" font-weight="800" fill="#60a5fa" opacity=".07">06</text>
+<circle cx="498" cy="322" r="5" fill="#60a5fa" class="pulse"/>
+<text class="m" x="514" y="327" font-size="14" letter-spacing="3.5" fill="#60a5fa">INTERESTS</text>
+<text x="496" y="370" font-size="20" font-weight="800" fill="#f1f5ff">Web · AI · Automation · UI/UX</text>
+<text class="m" x="496" y="396" font-size="12.5" letter-spacing="2.5" fill="#9aa8cc">DIGITAL CRAFT</text>
+</g></g>
+</svg>
